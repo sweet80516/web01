@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML and CSS 複習</title>
+    <link rel="stylesheet" href="css/my.css">
+    <style>
+        .box01{
+        width: 200px;
+        height:200px;
+        /* background: linear-gradient(45deg,rgb(241, 167, 167),rgb(172, 186, 247)); */
+        background-color: var(--primary-blush);
+        box-sizing: border-box;
+        margin-top: 30px;
+        margin-left: 20px;
+        padding-top: 40px;
+        padding-left: 5px;
+        border-radius: 20px;
+        box-shadow: 4px 4px 5px 5px var(--primary-cream);
+        color:var(--mist-blue-600);
+        font-size: 15px;
+        font-weight:bolder;
+        line-height:1.2;
+        letter-spacing: 2px;
+        transition:
+           transform 0.7s,
+           box-shadow 0.7s,
+           background-color 3s;   
+    }
+        .box02{
+            width: 300px;
+            height: 300px;
+            box-sizing: border-box;
+            background-color: var(--sage-500);
+            margin: 30px;
+            border-radius: 150px;
+            padding: 40px;
+            font-size: 20px;
+            box-shadow: 2px 2px 4px 4px var(--mist-blue-400);
+            color: var(--sand-500);
+            line-height: 1.2;
+            letter-spacing: 3px;
+            font-weight: bolder;
+            transition:
+            transform 0.8s,
+            background-color 3s;
+        }
+
+       
+    
+    .box01:hover{
+        /* background: linear-gradient(90deg,rgb(207, 236, 152),rgb(233, 233, 117)); */
+        background-color:var(--sage-300);
+        transform: translateX(5px)translateY(-5px)scale(1.01)rotate(1deg);
+        box-shadow: 5px -5px 12px 5px var(--sand-600);
+        color: var(--clay-600);
+         letter-spacing: 4px;
+    }
+
+    .box02:hover{
+        background-color: var(--text-soft-beige);
+        transform: scale(1.02) rotate(5deg);
+        color: var(--mist-blue-500);
+        font-weight: bolder;
+        transform:translateX(-10px) translateY(10px) scale(1.02) ;
+        
+    }
+    </style>
+</head>
+
+<body>
+    <div class="box01">
+      <P>部門網遊我想是以面積請在確實官方滿足固定不好意思，主義分為整合迅速皇帝關西進了。</P></div>
+<div class="box02">
+ <p>你的內置第二天，網遊家電機制鬱悶城市，聰明我國稿件執行時間領先去年平衡，靈魂協助分別國人，每日窗口。</p>
+</div>
+</body>
+</html>

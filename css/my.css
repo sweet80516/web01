@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&display=swap');
+
+body{
+    font-family: "Zen Maru Gothic", sans-serif;
+}
+
+:root{
+
+  /* =========================
+     🌫 主色系 Primary
+  ========================== */
+
+  --primary-mist-blue: #c9d5d8;
+  --primary-warm-sand: #fceacc;
+  --primary-sage: #c3d8c1;
+  --primary-blush: #ffcec5;
+  --primary-cream: #fff5c5;
+  --primary-clay: #f1c6bc;
+
+  /* =========================
+     ✍ 文字色系 Text
+  ========================== */
+
+  --text-soft-beige: #efd5bd;
+  --text-warm-gray: #d4cdbf;
+
+
+  /* =========================
+     🌫 Mist Blue Scale
+  ========================== */
+
+  --mist-blue-100: #eef3f4;
+  --mist-blue-200: #dde7ea;
+  --mist-blue-300: #c9d5d8;
+  --mist-blue-400: #b7c6ca;
+  --mist-blue-500: #9fb1b6;
+  --mist-blue-600: #889da3;
+
+
+  /* =========================
+     🌿 Sage Scale
+  ========================== */
+
+  --sage-100: #eef4ee;
+  --sage-200: #dde8dc;
+  --sage-300: #c3d8c1;
+  --sage-400: #aec8ac;
+  --sage-500: #97b596;
+  --sage-600: #7f9f7e;
+
+
+  /* =========================
+     🌸 Blush Scale
+  ========================== */
+
+  --blush-100: #fff3f1;
+  --blush-200: #ffe4e0;
+  --blush-300: #ffcec5;
+  --blush-400: #f5b8ae;
+  --blush-500: #e4a399;
+  --blush-600: #cc8e84;
+
+
+  /* =========================
+     🏖 Warm Sand Scale
+  ========================== */
+
+  --sand-100: #fffaf0;
+  --sand-200: #fdf2de;
+  --sand-300: #fceacc;
+  --sand-400: #f3dfbd;
+  --sand-500: #e4cfa9;
+  --sand-600: #d1ba92;
+
+
+  /* =========================
+     🍦 Cream Scale
+  ========================== */
+
+  --cream-100: #fffdf3;
+  --cream-200: #fff9de;
+  --cream-300: #fff5c5;
+  --cream-400: #f4e8b2;
+  --cream-500: #e5d89c;
+
+
+  /* =========================
+     🧱 Clay Scale
+  ========================== */
+
+  --clay-100: #fbefec;
+  --clay-200: #f6ded8;
+  --clay-300: #f1c6bc;
+  --clay-400: #e3afa4;
+  --clay-500: #cf958a;
+  --clay-600: #b97c72;
+
+
+  /* =========================
+     🪶 Neutral 商業中性色
+  ========================== */
+
+  --neutral-100: #f6f4f1;
+  --neutral-200: #ece8e2;
+  --neutral-300: #ddd7cf;
+  --neutral-400: #c9c1b7;
+  --neutral-500: #a9a197;
+  --neutral-600: #8a837a;
+  --neutral-700: #6d6760;
+  --neutral-800: #4f4a45;
+
+}
